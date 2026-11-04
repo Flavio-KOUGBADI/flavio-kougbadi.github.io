@@ -331,6 +331,7 @@ a {
 
 .nav-links {
     display: flex;
+    align-items: center;
     gap: 2rem;
 }
 
@@ -346,10 +347,15 @@ a {
 }
 
 .cv-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
     color: var(--primary-color);
-    font-weight: 700;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1;
     border: 1px solid var(--primary-color);
-    padding: 0.4rem 1rem;
+    padding: 0.32rem 0.8rem;
     border-radius: 50px;
     transition: var(--transition);
 }
@@ -357,7 +363,6 @@ a {
 .cv-link:hover {
     background: var(--primary-color);
     color: var(--text-on-primary);
-    transform: scale(1.05);
 }
 
 /* Navbar actions (lang toggle + hamburger grouped together) */
