@@ -5,6 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flavio KOUGBADI | Étudiant Epitech Bénin</title>
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (_) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
     <meta name="description"
         content="Portfolio de Flavio KOUGBADI, étudiant en informatique à Epitech Bénin. Découvrez mes projets C, C++ et Python.">
 
@@ -53,6 +65,10 @@
             </a>
         </nav>
         <div class="navbar-actions">
+            <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Activer le mode clair"
+                aria-pressed="false">
+                <i class="fa-solid fa-sun"></i>
+            </button>
             <button class="lang-toggle-btn" id="lang-toggle-btn" aria-label="Switch language"
                 data-i18n-aria="aria.lang-toggle">
                 <i class="fa-solid fa-globe"></i>
@@ -488,7 +504,7 @@
     <footer>
         <div class="container">
             <p data-i18n="footer">&copy; 2026 Flavio KOUGBADI. Conçu et développé avec passion.</p>
-            <a href="writeups.html" class="footer-link" data-i18n="footer.writeups">Write-ups HTB</a>
+            <a href="blogs.html" class="footer-link" data-i18n="footer.blogs">Blogs</a>
         </div>
     </footer>
 

@@ -4,9 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Write-ups HTB | Flavio KOUGBADI</title>
+    <title>Blogs | Flavio KOUGBADI</title>
     <meta name="description"
-        content="Write-ups des challenges Hack The Box résolus par Flavio KOUGBADI : méthodologie et solutions détaillées.">
+        content="Retrouvez les articles et blogs de Flavio KOUGBADI, du plus récent au plus ancien.">
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (_) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,6 +65,10 @@
             </a>
         </nav>
         <div class="navbar-actions">
+            <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Activer le mode clair"
+                aria-pressed="false">
+                <i class="fa-solid fa-sun"></i>
+            </button>
             <button class="lang-toggle-btn" id="lang-toggle-btn" aria-label="Switch language"
                 data-i18n-aria="aria.lang-toggle">
                 <i class="fa-solid fa-globe"></i>
@@ -66,18 +82,28 @@
     </header>
 
     <main>
-        <!-- Write-ups Section -->
-        <section id="writeups" class="writeups section">
+        <!-- Blogs Section -->
+        <section id="blogs" class="blogs section">
             <div class="container reveal">
-                <h2 class="section-title"><span class="accent-text" data-i18n="writeups.title">Write-ups HTB</span></h2>
-                <p class="writeups-intro" data-i18n="writeups.intro">
-                    Analyse et solutions détaillées des challenges Hack The Box que j'ai résolus, avec la méthodologie utilisée pour obtenir les flags.
+                <h2 class="section-title"><span class="accent-text" data-i18n="blogs.title">Blogs</span></h2>
+                <p class="blogs-intro" data-i18n="blogs.intro">
+                    Retrouvez ici mes articles et retours d'expérience, du plus récent au plus ancien.
                 </p>
 
-                <div id="writeups-list" class="writeups-list">
-                    <p class="writeups-empty" data-i18n="writeups.empty">
-                        Aucun write-up publié pour le moment. Revenez bientôt !
+                <div id="blogs-list" class="blogs-list">
+                    <p class="blogs-empty" data-i18n="blogs.empty">
+                        Aucun blog publié pour le moment. Revenez bientôt !
                     </p>
+
+                    <!--
+                        Ajouter les blogs ici, du plus récent au plus ancien :
+
+                        <a class="blog-card" href="URL_DU_BLOG">
+                            <time datetime="AAAA-MM-JJ">Date affichée</time>
+                            <h3>Titre du blog</h3>
+                            <p>Courte description du blog.</p>
+                        </a>
+                    -->
                 </div>
             </div>
         </section>
@@ -86,7 +112,7 @@
     <footer>
         <div class="container">
             <p data-i18n="footer">&copy; 2026 Flavio KOUGBADI. Conçu et développé avec passion.</p>
-            <a href="writeups.html" class="footer-link" data-i18n="footer.writeups">Write-ups HTB</a>
+            <a href="blogs.html" class="footer-link" data-i18n="footer.blogs">Blogs</a>
         </div>
     </footer>
 

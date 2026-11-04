@@ -13,6 +13,8 @@ const translations = {
         'aria.lang-toggle': 'Changer de langue',
         'aria.menu.open': 'Ouvrir le menu',
         'aria.menu.close': 'Fermer le menu',
+        'aria.theme.light': 'Activer le mode clair',
+        'aria.theme.dark': 'Activer le mode sombre',
 
         // Hero
         'hero.greeting': 'Bonjour, je suis',
@@ -92,14 +94,14 @@ const translations = {
         'contact.text': 'Je suis à la recherche d\'un stage pour consolider mes acquis et apporter ma valeur à votre équipe. N\'hésitez pas à me contacter.',
         'contact.cta': 'Dites bonjour',
 
-        // Write-ups
-        'writeups.title': 'Write-ups HTB',
-        'writeups.intro': 'Analyse et solutions détaillées des challenges Hack The Box que j\'ai résolus, avec la méthodologie utilisée pour obtenir les flags.',
-        'writeups.empty': 'Aucun write-up publié pour le moment. Revenez bientôt !',
+        // Blogs
+        'blogs.title': 'Blogs',
+        'blogs.intro': 'Retrouvez ici mes articles et retours d\'expérience, du plus récent au plus ancien.',
+        'blogs.empty': 'Aucun blog publié pour le moment. Revenez bientôt !',
 
         // Footer
         'footer': '&copy; 2026 Flavio KOUGBADI. Conçu et développé avec passion.',
-        'footer.writeups': 'Write-ups HTB'
+        'footer.blogs': 'Blogs'
     },
 
     en: {
@@ -115,6 +117,8 @@ const translations = {
         'aria.lang-toggle': 'Switch language',
         'aria.menu.open': 'Open menu',
         'aria.menu.close': 'Close menu',
+        'aria.theme.light': 'Switch to light mode',
+        'aria.theme.dark': 'Switch to dark mode',
 
         // Hero
         'hero.greeting': 'Hello, I am',
@@ -194,14 +198,14 @@ const translations = {
         'contact.text': 'I am looking for an internship to consolidate my skills and bring value to your team. Feel free to reach out.',
         'contact.cta': 'Say hello',
 
-        // Write-ups
-        'writeups.title': 'HTB Write-ups',
-        'writeups.intro': 'Detailed walkthroughs of the Hack The Box challenges I solved, including the methodology used to obtain the flags.',
-        'writeups.empty': 'No write-up published yet. Check back soon!',
+        // Blogs
+        'blogs.title': 'Blogs',
+        'blogs.intro': 'Find my articles and experience reports here, from most recent to oldest.',
+        'blogs.empty': 'No blog published yet. Check back soon!',
 
         // Footer
         'footer': '&copy; 2026 Flavio KOUGBADI. Designed and developed with passion.',
-        'footer.writeups': 'HTB Write-ups'
+        'footer.blogs': 'Blogs'
     }
 };
 
@@ -213,6 +217,27 @@ let currentLang = (() => {
         return 'fr';
     }
 })();
+
+function applyTheme(theme, persist = true) {
+    document.documentElement.setAttribute('data-theme', theme);
+
+    if (persist) {
+        try { localStorage.setItem('theme', theme); } catch (_) {}
+    }
+
+    const themeBtn = document.getElementById('theme-toggle-btn');
+    if (!themeBtn) return;
+
+    const isLight = theme === 'light';
+    const icon = themeBtn.querySelector('i');
+    if (icon) {
+        icon.className = isLight ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+    }
+
+    const dict = translations[currentLang] || translations.fr;
+    themeBtn.setAttribute('aria-pressed', String(isLight));
+    themeBtn.setAttribute('aria-label', dict[isLight ? 'aria.theme.dark' : 'aria.theme.light']);
+}
 
 function applyTranslations(lang) {
     currentLang = lang;
@@ -252,6 +277,10 @@ function applyTranslations(lang) {
         menuBtn.setAttribute('aria-label',
             isOpen ? dict['aria.menu.close'] : dict['aria.menu.open']);
     }
+
+    // Refresh theme button label/icon for the new language
+    const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+    applyTheme(currentTheme, false);
 }
 
 // ─── Apply translations ASAP (before full DOMContentLoaded to reduce FOUC) ──
@@ -307,6 +336,30 @@ document.addEventListener('DOMContentLoaded', () => {
     langToggleBtn.addEventListener('click', () => {
         applyTranslations(currentLang === 'fr' ? 'en' : 'fr');
     });
+
+    // ─── Theme toggle ───────────────────────────────────────────────
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+            const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+            applyTheme(currentTheme === 'light' ? 'dark' : 'light');
+        });
+    }
+
+    // Follow system theme changes until the visitor makes an explicit choice
+    const systemTheme = window.matchMedia('(prefers-color-scheme: light)');
+    const onSystemThemeChange = (event) => {
+        let savedTheme = null;
+        try { savedTheme = localStorage.getItem('theme'); } catch (_) {}
+        if (!savedTheme) {
+            applyTheme(event.matches ? 'light' : 'dark', false);
+        }
+    };
+    if (systemTheme.addEventListener) {
+        systemTheme.addEventListener('change', onSystemThemeChange);
+    } else if (systemTheme.addListener) {
+        systemTheme.addListener(onSystemThemeChange);
+    }
 
     // ─── Blob parallax ──────────────────────────────────────────────
     if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
