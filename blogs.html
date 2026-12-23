@@ -29,7 +29,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css?v=20261104">
+    <link rel="stylesheet" href="styles.css?v=20261223b">
 </head>
 
 <body>
@@ -41,13 +41,20 @@
 
     <!-- Mobile nav drawer -->
     <div class="mobile-nav-overlay" id="nav-overlay"></div>
-    <nav class="mobile-nav" id="mobile-nav">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile" aria-hidden="true">
+        <div class="mobile-nav-header">
+            <span class="logo">Flavio<span>.</span></span>
+            <button type="button" class="mobile-nav-close" id="mobile-nav-close" aria-label="Fermer le menu"
+                data-i18n-aria="aria.menu.close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
         <a href="index.html#about" class="nav-link" data-i18n="nav.about">À propos</a>
         <a href="index.html#skills" class="nav-link" data-i18n="nav.skills">Compétences</a>
         <a href="index.html#certifications" class="nav-link" data-i18n="nav.certifications">Certifications</a>
         <a href="index.html#projects" class="nav-link" data-i18n="nav.projects">Projets</a>
         <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
-        <a href="assets/Flavio_KOUGBADI_CV.pdf" class="nav-link" target="_blank">
+        <a href="assets/Flavio_KOUGBADI_CV.pdf" class="nav-link mobile-cv-link" target="_blank" rel="noopener">
             <i class="fa-solid fa-file-pdf"></i> <span data-i18n="nav.cv">CV</span>
         </a>
     </nav>
@@ -116,7 +123,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261223c"></script>
 </body>
 
 </html>

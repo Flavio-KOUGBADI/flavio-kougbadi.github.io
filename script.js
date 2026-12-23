@@ -28,7 +28,6 @@ const translations = {
         'hero.description': 'Étudiant en fin de 1ère année à Epitech Bénin, je m\'oriente vers la Data et l\'IA. Polyvalent, je réalise également du développement web et mobile assisté par l\'IA, et j\'automatise les tâches récurrentes pour résoudre des problèmes concrets.',
         'hero.cta.projects': 'Voir mes projets',
         'hero.cta.cv': 'Mon CV',
-        'hero.availability': 'À la recherche d\'un stage',
 
         // About
         'about.title': 'À propos',
@@ -100,9 +99,8 @@ const translations = {
         'projects.more.cta': 'Explorer le profil',
 
         // Contact
-        'contact.badge': 'Disponible pour un stage',
         'contact.title': 'Discutons de votre projet',
-        'contact.text': 'Je recherche un stage pour consolider mes acquis en Data, IA ou développement et apporter de la valeur à votre équipe. Écrivez-moi directement !',
+        'contact.text': 'Intéressé par la Data, l\'IA ou le développement d\'outils concrets ? N\'hésitez pas à m\'écrire pour échanger autour d\'un projet, d\'une collaboration ou d\'une question.',
         'contact.whatsapp.sub': 'Réponse rapide · +229 01 90 34 62 01',
         'contact.whatsapp.default': 'Bonjour Flavio, j\'ai visité votre portfolio et j\'aimerais échanger avec vous à propos d\'une opportunité !',
         'contact.form.name': 'Nom',
@@ -110,7 +108,7 @@ const translations = {
         'contact.form.email': 'Email',
         'contact.form.email.ph': 'vous@exemple.com',
         'contact.form.subject': 'Sujet',
-        'contact.form.subject.ph': 'Stage, collaboration, question...',
+        'contact.form.subject.ph': 'Projet, collaboration, question...',
         'contact.form.message': 'Message',
         'contact.form.message.ph': 'Bonjour Flavio, j\'aimerais discuter de...',
         'contact.form.submit': 'Envoyer par email',
@@ -154,7 +152,6 @@ const translations = {
         'hero.description': 'First-year student at Epitech Bénin focusing on Data and AI. Versatile, I also build web and mobile apps with AI assistance, and automate repetitive tasks to solve concrete problems.',
         'hero.cta.projects': 'View my projects',
         'hero.cta.cv': 'My Resume',
-        'hero.availability': 'Looking for an internship',
 
         // About
         'about.title': 'About',
@@ -226,9 +223,8 @@ const translations = {
         'projects.more.cta': 'Browse profile',
 
         // Contact
-        'contact.badge': 'Available for an internship',
         'contact.title': 'Let\'s talk about your project',
-        'contact.text': 'I am looking for an internship to strengthen my skills in Data, AI, or development and bring value to your team. Reach out directly!',
+        'contact.text': 'Interested in Data, AI, or building practical software? Feel free to reach out to discuss a project, a collaboration, or just ask a question.',
         'contact.whatsapp.sub': 'Fast reply · +229 01 90 34 62 01',
         'contact.whatsapp.default': 'Hello Flavio, I visited your portfolio and would love to discuss an opportunity with you!',
         'contact.form.name': 'Name',
@@ -236,7 +232,7 @@ const translations = {
         'contact.form.email': 'Email',
         'contact.form.email.ph': 'you@example.com',
         'contact.form.subject': 'Subject',
-        'contact.form.subject.ph': 'Internship, collaboration, question...',
+        'contact.form.subject.ph': 'Project, collaboration, question...',
         'contact.form.message': 'Message',
         'contact.form.message.ph': 'Hello Flavio, I would like to discuss...',
         'contact.form.submit': 'Send via email',
@@ -347,35 +343,53 @@ document.addEventListener('DOMContentLoaded', () => {
     // ─── Mobile nav ─────────────────────────────────────────────────
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileNav = document.getElementById('mobile-nav');
+    const mobileNavClose = document.getElementById('mobile-nav-close');
     const navOverlay = document.getElementById('nav-overlay');
 
     function openMenu() {
         if (!mobileNav || !navOverlay || !menuBtn) return;
         mobileNav.classList.add('open');
+        mobileNav.setAttribute('aria-hidden', 'false');
         navOverlay.classList.add('open');
         menuBtn.setAttribute('aria-expanded', 'true');
         const icon = menuBtn.querySelector('i');
         if (icon) icon.className = 'fa-solid fa-xmark';
         document.body.classList.add('menu-open');
+        document.documentElement.classList.add('menu-open');
     }
 
     function closeMenu() {
         if (!mobileNav || !navOverlay || !menuBtn) return;
         mobileNav.classList.remove('open');
+        mobileNav.setAttribute('aria-hidden', 'true');
         navOverlay.classList.remove('open');
         menuBtn.setAttribute('aria-expanded', 'false');
         const icon = menuBtn.querySelector('i');
         if (icon) icon.className = 'fa-solid fa-bars';
         document.body.classList.remove('menu-open');
+        document.documentElement.classList.remove('menu-open');
     }
 
     if (menuBtn && mobileNav && navOverlay) {
         menuBtn.addEventListener('click', () => {
             mobileNav.classList.contains('open') ? closeMenu() : openMenu();
         });
+        if (mobileNavClose) {
+            mobileNavClose.addEventListener('click', closeMenu);
+        }
         navOverlay.addEventListener('click', closeMenu);
         mobileNav.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', closeMenu);
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
+                closeMenu();
+            }
+        });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768 && mobileNav.classList.contains('open')) {
+                closeMenu();
+            }
         });
     }
 
