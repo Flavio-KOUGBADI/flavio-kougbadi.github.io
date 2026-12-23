@@ -18,18 +18,18 @@
         })();
     </script>
     <meta name="description"
-        content="Portfolio de Flavio KOUGBADI, étudiant en informatique à Epitech Bénin. Découvrez mes projets C, C++ et Python.">
+        content="Portfolio de Flavio KOUGBADI, étudiant en informatique à Epitech Bénin, orienté Data & IA. Découvrez mes projets C, Python, Data Science et Web/Mobile.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css?v=20261104">
+    <link rel="stylesheet" href="styles.css?v=20261223">
 </head>
 
 <body>
@@ -47,7 +47,7 @@
         <a href="#certifications" class="nav-link" data-i18n="nav.certifications">Certifications</a>
         <a href="#projects" class="nav-link" data-i18n="nav.projects">Projets</a>
         <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
-        <a href="assets/Flavio_KOUGBADI_CV.pdf" class="nav-link" target="_blank">
+        <a href="assets/Flavio_KOUGBADI_CV.pdf" class="nav-link" target="_blank" rel="noopener">
             <i class="fa-solid fa-file-pdf"></i> <span data-i18n="nav.cv">CV</span>
         </a>
     </nav>
@@ -60,7 +60,7 @@
             <a href="#certifications" class="nav-link" data-i18n="nav.certifications">Certifications</a>
             <a href="#projects" class="nav-link" data-i18n="nav.projects">Projets</a>
             <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
-            <a href="assets/Flavio_KOUGBADI_CV.pdf" class="nav-link cv-link" target="_blank">
+            <a href="assets/Flavio_KOUGBADI_CV.pdf" class="nav-link cv-link" target="_blank" rel="noopener">
                 <i class="fa-solid fa-file-pdf"></i> <span data-i18n="nav.cv">CV</span>
             </a>
         </nav>
@@ -84,46 +84,72 @@
     <main>
         <!-- Hero Section -->
         <section id="hero" class="hero">
-            <div class="container hero-content reveal">
-                <p class="greeting" data-i18n="hero.greeting">Bonjour, je suis</p>
-                <h1 class="name" data-i18n="hero.name">Flavio KOUGBADI</h1>
-                <h2 class="title">
-                    <span data-i18n="hero.title">Étudiant en Informatique </span>
-                    <span class="accent-text" data-i18n="hero.title.accent">orienté Data & IA</span>
-                </h2>
-                <p class="hero-description" data-i18n="hero.description">
-                    Étudiant en fin de 1ère année à Epitech Bénin, je m'oriente vers la Data et l'IA. Polyvalent, je réalise également du développement web et de la conception d'applications mobiles avec l'aide de l'IA. J'aime automatiser les processus récurrents pour résoudre des problèmes concrets.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary" data-i18n="hero.cta.projects">Voir mes projets</a>
-                    <a href="assets/Flavio_KOUGBADI_CV.pdf" target="_blank" class="btn btn-secondary">
-                        <i class="fa-solid fa-download"></i> <span data-i18n="hero.cta.cv">Mon CV</span>
-                    </a>
+            <div class="container hero-grid reveal">
+                <div class="hero-content">
+                    <p class="greeting" data-i18n="hero.greeting">Bonjour, je suis</p>
+                    <h1 class="name" data-i18n="hero.name">Flavio KOUGBADI</h1>
+                    <h2 class="title">
+                        <span data-i18n="hero.title">Étudiant en Informatique </span>
+                        <span class="accent-text" data-i18n="hero.title.accent">orienté Data &amp; IA</span>
+                    </h2>
+                    <p class="hero-description" data-i18n="hero.description">
+                        Étudiant en fin de 1ère année à Epitech Bénin, je m'oriente vers la Data et l'IA. Polyvalent, je réalise également du développement web et mobile assisté par l'IA, et j'automatise les tâches récurrentes pour résoudre des problèmes concrets.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-folder-open"></i>
+                            <span data-i18n="hero.cta.projects">Voir mes projets</span>
+                        </a>
+                        <a href="assets/Flavio_KOUGBADI_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+                            <i class="fa-solid fa-download"></i>
+                            <span data-i18n="hero.cta.cv">Mon CV</span>
+                        </a>
+                        <a href="https://wa.me/2290190346201?text=Bonjour%20Flavio%2C%20j%27ai%20visit%C3%A9%20votre%20portfolio%20et%20j%27aimerais%20%C3%A9changer%20avec%20vous%20%C3%A0%20propos%20d%27une%20opportunit%C3%A9%20%21"
+                            target="_blank" rel="noopener" class="btn btn-whatsapp-ghost js-whatsapp-link"
+                            aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                    <div class="hero-meta">
+                        <span><i class="fa-solid fa-location-dot"></i> Cotonou, Bénin</span>
+                        <span class="meta-dot">•</span>
+                        <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="meta-link">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                        <span class="meta-dot">•</span>
+                        <a href="https://www.linkedin.com/in/flavio-kougbadi-06235838a/" target="_blank" rel="noopener" class="meta-link">
+                            <i class="fa-brands fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-photo-frame">
+                        <img src="assets/me.webp" alt="Portrait de Flavio KOUGBADI" width="400" height="500">
+                    </div>
+                    <div class="availability-badge">
+                        <span class="status-dot"></span>
+                        <span data-i18n="hero.availability">À la recherche d'un stage</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- About Section (compact, no duplicate portrait) -->
         <section id="about" class="about section">
             <div class="container reveal">
-                <h2 class="section-title"><span class="accent-text" data-i18n="about.title">À propos de moi</span></h2>
-                <div class="about-content">
-                    <div class="about-image">
-                        <img src="assets/me.webp" alt="Flavio KOUGBADI">
+                <h2 class="section-title"><span class="accent-text" data-i18n="about.title">À propos</span></h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p data-i18n="about.p1">
+                            Étudiant en fin de première année à <strong>Epitech Bénin</strong>, je me spécialise progressivement en <strong>Data</strong> et <strong>Intelligence Artificielle</strong>. Grâce à la pédagogie par projets, j'ai appris à livrer rapidement et proprement en autonomie comme en équipe.
+                        </p>
+                        <p data-i18n="about.p2">
+                            Pour moi, coder sert à <strong>résoudre des problèmes concrets</strong> : automatisation Python, analyse prédictive, outils système Linux ou applications web et mobiles assistées par l'IA.
+                        </p>
                     </div>
-                    <div class="about-details">
-                        <div class="about-text">
-                            <p data-i18n="about.p1">
-                                Étudiant en fin de première année à <strong>Epitech Bénin</strong>, je m'oriente activement vers les domaines de la <strong>Data</strong> et de l'<strong>Intelligence Artificielle</strong>.
-                            </p>
-                            <p data-i18n="about.p2">
-                                Polyvalent et autonome grâce à la pédagogie par projets (PBL), je réalise également du développement web et j'utilise l'IA pour créer des applications mobiles. Pour moi, coder doit servir à <strong>résoudre des problèmes concrets</strong> et non pas coder pour le simple fait de coder.
-                            </p>
-                            <p data-i18n="about.p3">
-                                Très à l'aise avec la communication et le travail d'équipe, je suis orienté résultats et j'aime particulièrement concevoir des scripts en Python pour automatiser les tâches récurrentes.
-                            </p>
-                        </div>
-
+                    <div class="about-side">
                         <div class="about-stats">
                             <div class="stat-item">
                                 <strong data-i18n="about.stat1.value">1 an</strong>
@@ -131,119 +157,108 @@
                             </div>
                             <div class="stat-item">
                                 <strong data-i18n="about.stat2.value">10+</strong>
-                                <span data-i18n="about.stat2.label">projets Epitech validés</span>
+                                <span data-i18n="about.stat2.label">projets Epitech</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong data-i18n="about.stat3.value">5</strong>
+                                <span data-i18n="about.stat3.label">certifications</span>
                             </div>
                         </div>
-
-                        <div class="about-action">
-                            <a href="assets/Flavio_KOUGBADI_CV.pdf" download="Flavio_KOUGBADI_CV.pdf" class="btn btn-primary">
-                                <i class="fa-solid fa-download"></i> <span data-i18n="about.cta">Télécharger mon CV</span>
-                            </a>
-                        </div>
+                        <a href="assets/Flavio_KOUGBADI_CV.pdf" download="Flavio_KOUGBADI_CV.pdf" class="btn btn-secondary btn-sm">
+                            <i class="fa-solid fa-download"></i> <span data-i18n="about.cta">Télécharger mon CV</span>
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Skills Section -->
+        <!-- Skills Section (compact 3x2 grid, no ranking badges) -->
         <section id="skills" class="skills section">
             <div class="container reveal">
                 <h2 class="section-title"><span class="accent-text" data-i18n="skills.title">Compétences</span></h2>
-                <div class="skills-list">
+                <div class="skills-grid">
 
-                    <div class="skill-group">
-                        <div class="skill-group-label">
-                            <h3 data-i18n="skills.g1.title">Data & IA</h3>
-                            <span class="level-badge beginner" data-i18n="skills.g1.badge">Orienté / Débutant</span>
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon"><i class="fa-solid fa-brain"></i></span>
+                            <h3 data-i18n="skills.g1.title">Data &amp; IA</h3>
                         </div>
-                        <div class="skill-group-content">
-                            <p data-i18n="skills.g1.desc">Premiers pas en Data Science à travers la modélisation prédictive (Tardis), l'analyse de données historiques et l'initiation aux concepts de l'IA.</p>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Python</span>
-                                <span class="skill-tag">Pandas</span>
-                                <span class="skill-tag">Scikit-learn</span>
-                                <span class="skill-tag">Jupyter</span>
-                            </div>
+                        <p data-i18n="skills.g1.desc">Modélisation prédictive (Tardis), analyse de données historiques et concepts d'IA.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">Scikit-learn</span>
+                            <span class="skill-tag">Jupyter</span>
                         </div>
                     </div>
 
-                    <div class="skill-group">
-                        <div class="skill-group-label">
-                            <h3 data-i18n="skills.g2.title">Python & Automatisation</h3>
-                            <span class="level-badge advanced" data-i18n="skills.g2.badge">Avancé</span>
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon"><i class="fa-brands fa-python"></i></span>
+                            <h3 data-i18n="skills.g2.title">Python &amp; Automatisation</h3>
                         </div>
-                        <div class="skill-group-content">
-                            <p data-i18n="skills.g2.desc">Développement de scripts d'automatisation pour optimiser les processus récurrents, manipulation de données et algorithmique.</p>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Python 3</span>
-                                <span class="skill-tag">Scripts CLI</span>
-                                <span class="skill-tag">Flask</span>
-                                <span class="skill-tag">SQLite</span>
-                            </div>
+                        <p data-i18n="skills.g2.desc">Scripts d'automatisation pour processus récurrents, manipulation de données et algorithmique.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python 3</span>
+                            <span class="skill-tag">CLI</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">SQLite</span>
                         </div>
                     </div>
 
-                    <div class="skill-group">
-                        <div class="skill-group-label">
-                            <h3 data-i18n="skills.g3.title">Mobile & IA assistée</h3>
-                            <span class="level-badge intermediate" data-i18n="skills.g3.badge">Intermédiaire</span>
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                            <h3 data-i18n="skills.g3.title">Mobile &amp; IA assistée</h3>
                         </div>
-                        <div class="skill-group-content">
-                            <p data-i18n="skills.g3.desc">Conception et prototypage d'applications mobiles de A à Z (ex : Objectif Bac) assistés par des outils et API d'intelligence artificielle.</p>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Kotlin</span>
-                                <span class="skill-tag">React Native</span>
-                                <span class="skill-tag">Expo</span>
-                            </div>
+                        <p data-i18n="skills.g3.desc">Conception et prototypage d'applications mobiles de A à Z (Objectif Bac) assistés par l'IA.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Kotlin</span>
+                            <span class="skill-tag">React Native</span>
+                            <span class="skill-tag">Expo</span>
                         </div>
                     </div>
 
-                    <div class="skill-group">
-                        <div class="skill-group-label">
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon"><i class="fa-solid fa-code"></i></span>
                             <h3 data-i18n="skills.g4.title">Développement Web</h3>
-                            <span class="level-badge intermediate" data-i18n="skills.g4.badge">Intermédiaire</span>
                         </div>
-                        <div class="skill-group-content">
-                            <p data-i18n="skills.g4.desc">Conception d'interfaces web responsives, dynamiques et modernes orientées expérience utilisateur.</p>
-                            <div class="skill-tags">
-                                <span class="skill-tag">HTML / CSS</span>
-                                <span class="skill-tag">JavaScript</span>
-                                <span class="skill-tag">React</span>
-                                <span class="skill-tag">TypeScript</span>
-                                <span class="skill-tag">Firebase</span>
-                            </div>
+                        <p data-i18n="skills.g4.desc">Interfaces web responsives, dynamiques et modernes orientées expérience utilisateur.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML / CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Firebase</span>
                         </div>
                     </div>
 
-                    <div class="skill-group">
-                        <div class="skill-group-label">
-                            <h3 data-i18n="skills.g5.title">Langage C</h3>
-                            <span class="level-badge advanced" data-i18n="skills.g5.badge">Avancé</span>
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon"><i class="fa-solid fa-microchip"></i></span>
+                            <h3 data-i18n="skills.g5.title">Langage C &amp; C++</h3>
                         </div>
-                        <div class="skill-group-content">
-                            <p data-i18n="skills.g5.desc">Bases solides en programmation système Epitech : gestion de la mémoire, pointeurs, appels système Unix.</p>
-                            <div class="skill-tags">
-                                <span class="skill-tag">C</span>
-                                <span class="skill-tag">C++</span>
-                                <span class="skill-tag">Makefile</span>
-                                <span class="skill-tag">CSFML</span>
-                            </div>
+                        <p data-i18n="skills.g5.desc">Programmation système Epitech : gestion mémoire, pointeurs et appels système Unix.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">Makefile</span>
+                            <span class="skill-tag">CSFML</span>
                         </div>
                     </div>
 
-                    <div class="skill-group">
-                        <div class="skill-group-label">
-                            <h3 data-i18n="skills.g6.title">Unix & Shell</h3>
-                            <span class="level-badge advanced" data-i18n="skills.g6.badge">Avancé</span>
+                    <div class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon"><i class="fa-solid fa-terminal"></i></span>
+                            <h3 data-i18n="skills.g6.title">Unix, Shell &amp; SysAdmin</h3>
                         </div>
-                        <div class="skill-group-content">
-                            <p data-i18n="skills.g6.desc">Scripting Shell (Bash), maîtrise complète de l'environnement Linux, Makefile, compilation et gestion de versions.</p>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Bash</span>
-                                <span class="skill-tag">Linux</span>
-                                <span class="skill-tag">Git</span>
-                                <span class="skill-tag">SSH</span>
-                            </div>
+                        <p data-i18n="skills.g6.desc">Scripting Bash, administration Linux, sécurisation SSH/Fail2ban et reverse proxy Caddy.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">Linux</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">SSH</span>
                         </div>
                     </div>
 
@@ -251,214 +266,165 @@
             </div>
         </section>
 
-        <!-- Certifications Section -->
+        <!-- Certifications Section (horizontal strip + built-in preview modal) -->
         <section id="certifications" class="certifications section">
             <div class="container reveal">
-                <h2 class="section-title"><span class="accent-text" data-i18n="certs.title">Certifications</span></h2>
-                <div class="certifications-grid">
-
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fa-solid fa-shield-halved"></i>
-                        </div>
-                        <div class="cert-details">
-                            <h3 data-i18n="certs.c1.title">Fondamentaux de la Cybersécurité</h3>
-                            <p class="cert-issuer" data-i18n="certs.c1.issuer">IBM</p>
-                            <p class="cert-date">2026</p>
-                            <a href="https://www.credly.com/badges/2de2557a-699e-4caa-9e58-27fd619d223d" target="_blank" class="cert-link">
-                                <i class="fa-solid fa-eye"></i> <span data-i18n="certs.view">Voir la certification</span>
-                            </a>
-                        </div>
+                <div class="section-header-row">
+                    <h2 class="section-title"><span class="accent-text" data-i18n="certs.title">Certifications</span></h2>
+                    <div class="carousel-controls" aria-label="Navigation des certifications">
+                        <button type="button" class="carousel-btn" id="certs-prev" aria-label="Précédent">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button type="button" class="carousel-btn" id="certs-next" aria-label="Suivant">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
                     </div>
+                </div>
 
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fa-solid fa-globe"></i>
-                        </div>
-                        <div class="cert-details">
-                            <h3 data-i18n="certs.c2.title">Maîtrise des Fondamentaux d'Internet</h3>
-                            <p class="cert-issuer" data-i18n="certs.c2.issuer">MTN Academy</p>
-                            <p class="cert-date">2026</p>
-                            <a href="https://github.com/Flavio-KOUGBADI/My-certifications/blob/master/Les_fondamentaux_d_Internet_Certificate.jpg" target="_blank" class="cert-link">
-                                <i class="fa-solid fa-eye"></i> <span data-i18n="certs.view">Voir la certification</span>
-                            </a>
-                        </div>
-                    </div>
+                <div class="certifications-track" id="certifications-track">
 
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fa-solid fa-laptop-code"></i>
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <span class="cert-year">2026</span>
                         </div>
-                        <div class="cert-details">
-                            <h3 data-i18n="certs.c3.title">Développement Web</h3>
-                            <p class="cert-issuer" data-i18n="certs.c3.issuer">Sololearn</p>
-                            <p class="cert-date">2026</p>
-                            <a href="https://www.sololearn.com/certificates/CC-JTX33SAE" target="_blank" class="cert-link">
-                                <i class="fa-solid fa-eye"></i> <span data-i18n="certs.view">Voir la certification</span>
-                            </a>
-                        </div>
-                    </div>
+                        <h3 data-i18n="certs.c1.title">Fondamentaux de la Cybersécurité</h3>
+                        <p class="cert-issuer" data-i18n="certs.c1.issuer">IBM · Credly</p>
+                        <a href="https://www.credly.com/badges/2de2557a-699e-4caa-9e58-27fd619d223d" target="_blank" rel="noopener" class="cert-link">
+                            <i class="fa-solid fa-circle-check"></i> <span data-i18n="certs.verify">Vérifier</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-ext"></i>
+                        </a>
+                    </article>
 
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fa-solid fa-code"></i>
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <span class="cert-year">2026</span>
                         </div>
-                        <div class="cert-details">
-                            <h3 data-i18n="certs.c4.title">Introduction à C++</h3>
-                            <p class="cert-issuer" data-i18n="certs.c4.issuer">Sololearn</p>
-                            <p class="cert-date">2026</p>
-                            <a href="https://www.sololearn.com/certificates/CC-ND3GC32M" target="_blank" class="cert-link">
-                                <i class="fa-solid fa-eye"></i> <span data-i18n="certs.view">Voir la certification</span>
-                            </a>
-                        </div>
-                    </div>
+                        <h3 data-i18n="certs.c2.title">Maîtrise des Fondamentaux d'Internet</h3>
+                        <p class="cert-issuer" data-i18n="certs.c2.issuer">MTN Academy</p>
+                        <button type="button"
+                            class="cert-link cert-preview-btn"
+                            data-cert-title="Maîtrise des Fondamentaux d'Internet"
+                            data-cert-issuer="MTN Academy · 2026"
+                            data-cert-img="https://raw.githubusercontent.com/Flavio-KOUGBADI/My-certifications/master/Les_fondamentaux_d_Internet_Certificate.jpg"
+                            data-cert-url="https://github.com/Flavio-KOUGBADI/My-certifications/blob/master/Les_fondamentaux_d_Internet_Certificate.jpg">
+                            <i class="fa-solid fa-eye"></i> <span data-i18n="certs.preview">Aperçu</span>
+                        </button>
+                    </article>
 
-                    <div class="cert-card">
-                        <div class="cert-icon">
-                            <i class="fa-brands fa-cuttlefish"></i>
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <span class="cert-year">2026</span>
                         </div>
-                        <div class="cert-details">
-                            <h3 data-i18n="certs.c5.title">C intermédiaire</h3>
-                            <p class="cert-issuer" data-i18n="certs.c5.issuer">Sololearn</p>
-                            <p class="cert-date">2026</p>
-                            <a href="https://www.sololearn.com/certificates/CC-RLXIU6P0" target="_blank" class="cert-link">
-                                <i class="fa-solid fa-eye"></i> <span data-i18n="certs.view">Voir la certification</span>
-                            </a>
+                        <h3 data-i18n="certs.c3.title">Développement Web</h3>
+                        <p class="cert-issuer" data-i18n="certs.c3.issuer">Sololearn</p>
+                        <a href="https://www.sololearn.com/certificates/CC-JTX33SAE" target="_blank" rel="noopener" class="cert-link">
+                            <i class="fa-solid fa-circle-check"></i> <span data-i18n="certs.verify">Vérifier</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-ext"></i>
+                        </a>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <div class="cert-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <span class="cert-year">2026</span>
                         </div>
-                    </div>
+                        <h3 data-i18n="certs.c4.title">Introduction à C++</h3>
+                        <p class="cert-issuer" data-i18n="certs.c4.issuer">Sololearn</p>
+                        <a href="https://www.sololearn.com/certificates/CC-ND3GC32M" target="_blank" rel="noopener" class="cert-link">
+                            <i class="fa-solid fa-circle-check"></i> <span data-i18n="certs.verify">Vérifier</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-ext"></i>
+                        </a>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <div class="cert-icon">
+                                <i class="fa-brands fa-cuttlefish"></i>
+                            </div>
+                            <span class="cert-year">2026</span>
+                        </div>
+                        <h3 data-i18n="certs.c5.title">C intermédiaire</h3>
+                        <p class="cert-issuer" data-i18n="certs.c5.issuer">Sololearn</p>
+                        <a href="https://www.sololearn.com/certificates/CC-RLXIU6P0" target="_blank" rel="noopener" class="cert-link">
+                            <i class="fa-solid fa-circle-check"></i> <span data-i18n="certs.verify">Vérifier</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-ext"></i>
+                        </a>
+                    </article>
 
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section -->
+        <!-- Projects Section (filterable compact bento grid, Data & IA featured first) -->
         <section id="projects" class="projects section">
             <div class="container reveal">
-                <h2 class="section-title"><span class="accent-text" data-i18n="projects.title">Projets</span></h2>
-
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="assets/my_hunter.webp" alt="my_hunter screenshot">
-                        </div>
-                        <div class="project-info">
-                            <div class="project-tech">
-                                <span>C</span>
-                                <span>CSFML</span>
-                            </div>
-                            <h3>my_hunter</h3>
-                            <p data-i18n="projects.p1.desc">Recréation du célèbre jeu vidéo Duck Hunt. Utilisation de la bibliothèque graphique CSFML pour la gestion des fenêtres, des sprites, des événements et des animations.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
-                                    <i class="fa-brands fa-github"></i> GitHub
-                                </a>
-                            </div>
-                        </div>
+                <div class="section-header-row projects-header">
+                    <h2 class="section-title"><span class="accent-text" data-i18n="projects.title">Projets</span></h2>
+                    <div class="filter-pills" role="tablist" aria-label="Filtrer les projets">
+                        <button type="button" class="filter-pill active" data-filter="all" data-i18n="projects.filter.all">Tous</button>
+                        <button type="button" class="filter-pill" data-filter="data" data-i18n="projects.filter.data">Data &amp; IA</button>
+                        <button type="button" class="filter-pill" data-filter="system" data-i18n="projects.filter.system">C &amp; Système</button>
+                        <button type="button" class="filter-pill" data-filter="app" data-i18n="projects.filter.app">App &amp; Mobile</button>
                     </div>
+                </div>
 
-                    <div class="project-card">
+                <div class="projects-grid" id="projects-grid">
+
+                    <!-- Featured: Tardis (Data & IA) -->
+                    <article class="project-card project-featured" data-category="data">
                         <div class="project-image">
-                            <img src="assets/my_radar.webp" alt="my_radar screenshot">
+                            <img src="assets/data_tardis.webp" alt="Aperçu du projet Tardis" loading="lazy">
                         </div>
                         <div class="project-info">
                             <div class="project-tech">
-                                <span>C</span>
-                                <span>CSFML</span>
-                                <span data-i18n="projects.tag.maths">Maths</span>
-                            </div>
-                            <h3>my_radar</h3>
-                            <p data-i18n="projects.p2.desc">Simulation 2D d'un système de radar de contrôle aérien avec de nombreux avions et tours de contrôle. Optimisation avec un Quadtree pour gérer efficacement les collisions.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
-                                    <i class="fa-brands fa-github"></i> GitHub
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="assets/my_top.webp" alt="top command screenshot">
-                        </div>
-                        <div class="project-info">
-                            <div class="project-tech">
-                                <span>C</span>
-                                <span data-i18n="projects.tag.system">Système</span>
-                                <span>Ncurses</span>
-                            </div>
-                            <h3>Top</h3>
-                            <p data-i18n="projects.p3.desc">Recodage de la commande système <code>top</code> sous Linux. Parsing du dossier <code>/proc</code> pour récupérer en temps réel les informations sur les processus et les ressources système.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
-                                    <i class="fa-brands fa-github"></i> GitHub
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="assets/custom_shell.svg" alt="42sh screenshot">
-                        </div>
-                        <div class="project-info">
-                            <div class="project-tech">
-                                <span>C</span>
-                                <span>Unix</span>
-                                <span>Shell</span>
-                            </div>
-                            <h3>42sh</h3>
-                            <p data-i18n="projects.p4.desc">Développement d'un interpréteur de commandes Unix (shell) complet de A à Z. Implémentation des pipes, redirections, variables d'environnement et d'un éditeur de ligne avancé.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
-                                    <i class="fa-brands fa-github"></i> GitHub
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="assets/data_tardis.webp" alt="Tardis screenshot">
-                        </div>
-                        <div class="project-info">
-                            <div class="project-tech">
+                                <span class="tech-accent" data-i18n="projects.badge.featured">Projet phare</span>
                                 <span>Python</span>
                                 <span data-i18n="projects.tag.ml">Machine Learning</span>
                                 <span data-i18n="projects.tag.ds">Data Science</span>
                             </div>
                             <h3>Tardis</h3>
-                            <p data-i18n="projects.p5.desc">Mon tout premier projet en Data Science : création d'un modèle prédictif de retards de train basé sur l'analyse de données historiques de la SNCF.</p>
+                            <p data-i18n="projects.p5.desc">Premier projet Data Science : modèle prédictif de retards de trains basé sur l'analyse de données historiques de la SNCF (Pandas, Scikit-learn, Matplotlib).</p>
                             <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
                                     <i class="fa-brands fa-github"></i> GitHub
                                 </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="assets/objectif_bac.webp" alt="Objectif Bac screenshot">
+                    <article class="project-card" data-category="app data">
+                        <div class="project-image project-image-contain">
+                            <img src="assets/objectif_bac.webp" alt="Aperçu de l'application Objectif Bac" loading="lazy">
                         </div>
                         <div class="project-info">
                             <div class="project-tech">
                                 <span data-i18n="projects.tag.mobile">Mobile App</span>
                                 <span data-i18n="projects.tag.ai">IA Assistée</span>
-                                <span data-i18n="projects.tag.edu">Éducation</span>
                             </div>
                             <h3>Objectif Bac</h3>
-                            <p data-i18n="projects.p6.desc">Application mobile développée de A à Z avec assistance de l'IA pour aider mon cousin à réviser ses cours d'Histoire-Géographie la veille du Baccalauréat.</p>
+                            <p data-i18n="projects.p6.desc">App mobile conçue de A à Z avec l'IA pour aider mon cousin à réviser l'Histoire-Géographie la veille du Bac.</p>
                             <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
                                     <i class="fa-brands fa-github"></i> GitHub
                                 </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
+                    <article class="project-card" data-category="system">
                         <div class="project-image">
-                            <img src="assets/vault.webp" alt="Vault Linux screenshot">
+                            <img src="assets/vault.webp" alt="Aperçu du projet Vault" loading="lazy">
                         </div>
                         <div class="project-info">
                             <div class="project-tech">
@@ -467,48 +433,233 @@
                                 <span data-i18n="projects.tag.security">Sécurité</span>
                             </div>
                             <h3>Vault</h3>
-                            <p data-i18n="projects.p7.desc">Installation et configuration de serveurs SSH et multimédia sous Rocky OS, sécurisation avec Fail2ban et mise en place d'un reverse proxy Caddy.</p>
+                            <p data-i18n="projects.p7.desc">Serveurs SSH et multimédia (Rocky OS, Jellyfin), sécurisation Fail2ban et reverse proxy Caddy.</p>
                             <div class="project-links">
-                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" class="project-link">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
                                     <i class="fa-brands fa-github"></i> GitHub
                                 </a>
                             </div>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="project-card" data-category="system">
+                        <div class="project-image">
+                            <img src="assets/custom_shell.svg" alt="Aperçu du shell 42sh" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tech">
+                                <span>C</span>
+                                <span>Unix</span>
+                                <span>Shell</span>
+                            </div>
+                            <h3>42sh</h3>
+                            <p data-i18n="projects.p4.desc">Interpréteur de commandes Unix complet : pipes, redirections, variables d'environnement et éditeur de ligne.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="system">
+                        <div class="project-image">
+                            <img src="assets/my_top.webp" alt="Aperçu de la commande Top" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tech">
+                                <span>C</span>
+                                <span data-i18n="projects.tag.system">Système</span>
+                                <span>Ncurses</span>
+                            </div>
+                            <h3>Top</h3>
+                            <p data-i18n="projects.p3.desc">Recodage de la commande Linux <code>top</code> avec parsing temps réel de <code>/proc</code> pour suivre les ressources.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="system">
+                        <div class="project-image">
+                            <img src="assets/my_radar.webp" alt="Aperçu de my_radar" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tech">
+                                <span>C</span>
+                                <span>CSFML</span>
+                                <span data-i18n="projects.tag.maths">Maths</span>
+                            </div>
+                            <h3>my_radar</h3>
+                            <p data-i18n="projects.p2.desc">Simulation 2D d'un radar aérien avec Quadtree pour optimiser la détection des collisions entre avions.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="app system">
+                        <div class="project-image">
+                            <img src="assets/my_hunter.webp" alt="Aperçu de my_hunter" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tech">
+                                <span>C</span>
+                                <span>CSFML</span>
+                            </div>
+                            <h3>my_hunter</h3>
+                            <p data-i18n="projects.p1.desc">Recréation du jeu Duck Hunt en CSFML : gestion des fenêtres, sprites, événements et animations.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-link">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Balanced grid filler CTA -->
+                    <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="project-card project-more-card" data-category="all-cta">
+                        <i class="fa-brands fa-github project-more-icon"></i>
+                        <h3 data-i18n="projects.more.title">Plus sur GitHub</h3>
+                        <p data-i18n="projects.more.desc">Découvrez l'ensemble de mes dépôts, scripts Python et projets Epitech.</p>
+                        <span class="project-link">
+                            <span data-i18n="projects.more.cta">Explorer le profil</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
 
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- Contact Section (2-column modern card + WhatsApp + interactive form) -->
         <section id="contact" class="contact section">
             <div class="container reveal">
-                <div class="contact-box">
-                    <h2 class="section-title" data-i18n="contact.title">Contact</h2>
-                    <p data-i18n="contact.text">Je suis à la recherche d'un stage pour consolider mes acquis et apporter ma valeur à votre équipe. N'hésitez pas à me contacter.</p>
-                    <a href="mailto:flaviokougbadi2018@gmail.com" class="btn btn-primary btn-large" data-i18n="contact.cta">Dites bonjour</a>
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <span class="contact-pill">
+                            <span class="status-dot"></span>
+                            <span data-i18n="contact.badge">Disponible pour un stage</span>
+                        </span>
+                        <h2 data-i18n="contact.title">Discutons de votre projet</h2>
+                        <p data-i18n="contact.text">Je recherche un stage pour consolider mes acquis en Data, IA ou développement et apporter de la valeur à votre équipe. Écrivez-moi directement !</p>
 
-                    <div class="social-links">
-                        <a href="https://github.com/Flavio-KOUGBADI" target="_blank" aria-label="GitHub">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/flavio-kougbadi-06235838a/" target="_blank" aria-label="LinkedIn">
-                            <i class="fa-brands fa-linkedin"></i>
-                        </a>
+                        <div class="contact-channels">
+                            <a href="https://wa.me/2290190346201?text=Bonjour%20Flavio%2C%20j%27ai%20visit%C3%A9%20votre%20portfolio%20et%20j%27aimerais%20%C3%A9changer%20avec%20vous%20%C3%A0%20propos%20d%27une%20opportunit%C3%A9%20%21"
+                                target="_blank" rel="noopener" class="channel-card channel-whatsapp js-whatsapp-link">
+                                <span class="channel-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                                <span class="channel-body">
+                                    <strong>WhatsApp</strong>
+                                    <small data-i18n="contact.whatsapp.sub">Réponse rapide · +229 01 90 34 62 01</small>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+                            </a>
+
+                            <div class="channel-card">
+                                <span class="channel-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <span class="channel-body">
+                                    <strong>Email</strong>
+                                    <small>flaviokougbadi2018@gmail.com</small>
+                                </span>
+                                <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="flaviokougbadi2018@gmail.com" aria-label="Copier l'adresse email">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/Flavio-KOUGBADI" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/flavio-kougbadi-06235838a/" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                            </a>
+                        </div>
                     </div>
+
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name" data-i18n="contact.form.name">Nom</label>
+                                <input type="text" id="contact-name" name="name" required
+                                    placeholder="Votre nom" data-i18n-placeholder="contact.form.name.ph">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email" data-i18n="contact.form.email">Email</label>
+                                <input type="email" id="contact-email" name="email" required
+                                    placeholder="vous@exemple.com" data-i18n-placeholder="contact.form.email.ph">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject" data-i18n="contact.form.subject">Sujet</label>
+                            <input type="text" id="contact-subject" name="subject" required
+                                placeholder="Stage, collaboration, question..." data-i18n-placeholder="contact.form.subject.ph">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message" data-i18n="contact.form.message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4" required
+                                placeholder="Bonjour Flavio, j'aimerais discuter de..." data-i18n-placeholder="contact.form.message.ph"></textarea>
+                        </div>
+
+                        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span data-i18n="contact.form.submit">Envoyer par email</span>
+                            </button>
+                            <button type="button" class="btn btn-whatsapp btn-full" id="send-whatsapp-btn">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span data-i18n="contact.form.whatsapp">Via WhatsApp</span>
+                            </button>
+                        </div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Certificate Preview Modal -->
+    <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+        <div class="cert-modal-backdrop" id="cert-modal-backdrop"></div>
+        <div class="cert-modal-dialog">
+            <div class="cert-modal-header">
+                <div>
+                    <h3 id="cert-modal-title"></h3>
+                    <p id="cert-modal-issuer"></p>
+                </div>
+                <button type="button" class="cert-modal-close" id="cert-modal-close" aria-label="Fermer l'aperçu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="cert-modal-body">
+                <img id="cert-modal-img" src="" alt="">
+                <div class="cert-modal-fallback" id="cert-modal-fallback" hidden>
+                    <i class="fa-regular fa-file-image"></i>
+                    <p data-i18n="certs.modal.fallback">Impossible de charger l'aperçu directement ici.</p>
+                </div>
+            </div>
+            <div class="cert-modal-footer">
+                <a id="cert-modal-external" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span data-i18n="certs.modal.open">Ouvrir l'original</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <footer>
-        <div class="container">
+        <div class="container footer-inner">
             <p data-i18n="footer">&copy; 2026 Flavio KOUGBADI. Conçu et développé avec passion.</p>
             <a href="blogs.html" class="footer-link" data-i18n="footer.blogs">Blogs</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261223"></script>
 </body>
 
 </html>
